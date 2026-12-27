@@ -46,6 +46,13 @@
 .who p {
   color: #dedad3;
 }
+/* on tablets the intro sits under the name, clear of the project list */
+@media (min-width: 761px) and (max-width: 1023px) {
+  .who {
+    grid-template-columns: minmax(0, 340px);
+    gap: 18px;
+  }
+}
 .menu {
   position: absolute;
   right: var(--pad);
