@@ -8,17 +8,21 @@ const CASES = [
     block: 'Nobody has named the approver',
     msg: '₹15,000 is still open on my side. Could you tell me who is approving it, and when I should expect it?',
     reply: 'It’s with Meera. Friday.',
+    date: 'Friday',
+    ask: 'Friday. Did the ₹15,000 arrive?',
     end: '₹15,000 landed.',
-    endp: 'They named the approver and a date. Stackivo watched the date, then checked the money arrived.',
+    endp: 'They named the approver and a date. Stackivo saved the date, and you confirmed the money.',
   },
   {
     say: 'Oh, did you send the invoice?',
     read: 'They say there is no invoice',
-    block: 'It went to someone who has left',
+    block: 'Nobody has said who should get it',
     msg: 'Sending the invoice for ₹15,000 again here. Could you confirm who should receive it, and the date it will be paid?',
     reply: 'Got it. Send it to accounts. Monday.',
+    date: 'Monday',
+    ask: 'Monday. Did the ₹15,000 arrive?',
     end: '₹15,000 landed.',
-    endp: 'The invoice reached the right person this time. Stackivo watched the date, then checked the money arrived.',
+    endp: 'They said who handles it and gave a date. Stackivo saved the date, and you confirmed the money.',
   },
   {
     say: 'Can we do half now, half later?',
@@ -26,8 +30,10 @@ const CASES = [
     block: '“Later” has no date',
     msg: 'Half now works for me. Please send ₹7,500 today, and confirm the date for the other ₹7,500 so I can note it.',
     reply: 'Sent ₹7,500. Rest on the 10th.',
+    date: 'The 10th, for the other ₹7,500',
+    ask: 'Did the first ₹7,500 arrive?',
     end: '₹7,500 landed. ₹7,500 has a date.',
-    endp: '“Later” became a date in writing. Stackivo keeps watching it until the rest arrives.',
+    endp: '“Later” became a date in writing. Stackivo saved it, and will ask you about the rest.',
   },
 ];
 const says = $('says'),
@@ -103,17 +109,31 @@ $('yes').onclick = async () => {
   line('They replied', cur.reply);
   await wait(1700);
   if (me !== run) return;
-  mood.coin = 1;
-  $('end').textContent = cur.end;
-  $('endp').textContent = cur.endp;
-  $('s3').hidden = false;
+  line('Saved the date', cur.date);
+  await wait(1100);
+  if (me !== run) return;
+  $('askq').textContent = cur.ask;
+  $('s4').hidden = false;
 };
+// Stackivo can't see the bank account, so the freelancer says whether the money came.
+const settle = (came) => {
+  mood.coin = came;
+  $('end').textContent = came ? cur.end : 'Still open.';
+  $('endp').textContent = came
+    ? cur.endp
+    : 'Stackivo keeps collecting, and drafts the next follow-up for you to approve.';
+  $('s4').hidden = true;
+  $('s3').hidden = false;
+  $('again').focus({ preventScroll: true });
+};
+$('came').onclick = () => settle(1);
+$('notyet').onclick = () => settle(0);
 $('again').onclick = () => {
   run++;
   mood.coin = mood.read = 0;
   mood.phone = [];
   found.replaceChildren();
-  $('s2').hidden = $('s3').hidden = true;
+  $('s2').hidden = $('s3').hidden = $('s4').hidden = true;
   draft.textContent = '';
   sb.forEach((x) => {
     x.disabled = false;

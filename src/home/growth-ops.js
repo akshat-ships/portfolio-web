@@ -71,7 +71,7 @@ const done = () => {
       mail = 0.001;
       say('Sent, because you approved it.', 'From here the agent handles the replies.');
       await wait(1900);
-      say('They replied: “Sounds useful. When?”', 'The agent offered three free times, never back to back.');
+      say('They replied: “Sounds useful. When?”', 'The agent offered free times to choose from.');
       await wait(2300);
       book = 1;
       say(

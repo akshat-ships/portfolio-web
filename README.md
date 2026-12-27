@@ -15,6 +15,7 @@ A static site built with Vite and three.js. It has no server and no database.
 
 ## Before it goes public
 
-1. Fill every dashed box, then delete its `data-gap` paragraph marker. A production build on Vercel stops while any remain. Preview builds still work.
-2. Once every sentence is approved, remove the `noindex` line from `index.html` and `loanpro/index.html`, so search engines can list the site.
+The `noindex` line in `index.html` and `loanpro/index.html` asks search engines not to list the site. Remove it from both files once every sentence is approved.
+
+If a paragraph still needs words, add `data-gap` to it. A production build on Vercel stops until the marker is gone. Preview builds still work.
 # portfolio-web

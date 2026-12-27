@@ -29,11 +29,15 @@ h2 {
 .small {
   font-size: 16px;
 }
-.gap {
+.own {
   margin-top: 48px;
-  padding: 18px 20px;
-  border: 1.5px dashed currentColor;
-  max-width: 560px;
+  max-width: 21em;
+  font-size: clamp(24px, 2.3vw, 36px);
+  line-height: 1.22;
+  letter-spacing: -0.012em;
+}
+.own p + p {
+  margin-top: 0.8em;
 }
 section {
   padding-block: clamp(72px, 13svh, 140px);
