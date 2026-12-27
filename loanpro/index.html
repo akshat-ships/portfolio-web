@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>LoanPro, by Akshat Jain</title>
+    <meta
+      name="description"
+      content="How Akshat Jain built LoanPro, loan software for shops that lend against gold and silver, and brought it to 45–50 paying users."
+    />
+    <!-- Remove this line only when Akshat has approved every sentence. -->
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#7c1212" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <meta property="og:title" content="LoanPro, by Akshat Jain" />
+    <meta
+      property="og:description"
+      content="How Akshat Jain built LoanPro, loan software for shops that lend against gold and silver, and brought it to 45–50 paying users."
+    />
+    <meta property="og:type" content="website" />
+  </head>
+  <body>
+    <header>
+      <a href="/">Akshat Jain</a>
+      <nav aria-label="Page">
+        <a href="/#stackivo">Work</a><a href="/#about">About</a><a href="/#contact">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="top">
+        <div class="pin">
+          <canvas
+            id="book"
+            role="img"
+            aria-label="A red cloth shop register tied with string, with gold bangles beside it. It opens as you scroll."
+          ></canvas>
+          <div class="title">
+            <h1>LoanPro</h1>
+            <p>Loan software for shops that lend against gold and silver.</p>
+          </div>
+          <dl class="facts">
+            <div>
+              <dt>My role</dt>
+              <dd>Founder</dd>
+            </div>
+            <div>
+              <dt>Users</dt>
+              <dd>45–50 paying</dd>
+            </div>
+            <div>
+              <dt>Plans</dt>
+              <dd>₹599 to ₹1,399 a month</dd>
+            </div>
+            <div>
+              <dt>Runs on</dt>
+              <dd>Windows, with a web version in progress</dd>
+            </div>
+            <div>
+              <dt>Live site</dt>
+              <dd><a href="https://loanpro.tech">loanpro.tech</a></dd>
+            </div>
+          </dl>
+          <div id="wash"></div>
+        </div>
+      </section>
+
+      <section class="reg" id="register">
+        <div class="intro">
+          <h2>The shop with a paper register</h2>
+          <div>
+            <p>
+              LoanPro is for shops that keep their gold and silver loans in paper registers. This is one. Meena Joshi is
+              at the counter with her money, and she wants her chain back.
+            </p>
+            <p class="task" id="task" aria-live="polite">Find her loan.</p>
+          </div>
+        </div>
+        <div class="spread" id="spread"></div>
+        <div class="ask" id="ask"><button id="giveup" type="button">I give up</button></div>
+        <div class="find" id="find" hidden>
+          <div class="bar"><span id="typed"></span></div>
+          <div class="card" id="card" hidden>
+            <b>Meena Joshi</b><span>Loan 118</span><span>One gold chain, 18.4 g</span><span>₹60,000 lent</span>
+          </div>
+        </div>
+        <p class="made">Made-up customers and loans.</p>
+        <p class="gap" data-gap>Your words go here: how you found this problem, and the first shop you spoke to.</p>
+      </section>
+
+      <section class="day" id="day">
+        <div class="intro">
+          <h2>Closing time</h2>
+          <p>The shutter is coming down. Pick what the owner wants to know.</p>
+        </div>
+        <div class="qs" id="qs" role="group" aria-label="Questions"></div>
+        <div class="screen" id="screen">
+          <img
+            id="dash"
+            src="/src/loanpro/dashboard.webp"
+            width="1780"
+            height="860"
+            alt="LoanPro dashboard panels showing new loans, gold and silver held, cash balance and deposits, with sample data"
+          /><i id="ring"></i>
+        </div>
+        <p class="made">The LoanPro dashboard, with sample data.</p>
+      </section>
+
+      <section class="sum" id="interest">
+        <div class="intro">
+          <h2>The sum that has to be right</h2>
+          <div>
+            <p>
+              Lend ₹1,00,000 at 24% a year. Read that yearly rate as a monthly one, and the interest comes out twelve
+              times too high.
+            </p>
+            <p class="small">33 checks compare the web version’s sums with the desktop app’s.</p>
+          </div>
+        </div>
+        <div class="heap">
+          <canvas id="coins" role="img" aria-label="Stacks of coins showing the interest owed"></canvas>
+          <div class="read">
+            <p id="how">Read as 24% a year</p>
+            <b id="owed" aria-live="polite"></b>
+          </div>
+        </div>
+        <div class="ctl">
+          <label for="months">After <b id="mn">6 months</b></label
+          ><input id="months" type="range" min="1" max="12" value="6" /><button
+            id="mis"
+            type="button"
+            aria-pressed="false"
+          >
+            Now misread it
+          </button>
+        </div>
+      </section>
+
+      <section class="price" id="plans">
+        <div class="intro">
+          <h2>Three plans, and a phone call</h2>
+          <p>
+            Most shop owners want to talk to someone before they pay. So the site offers a call first, in Hindi or
+            English.
+          </p>
+        </div>
+        <ol>
+          <li><b>₹599</b><span>One owner, one computer, and every loan and payment tracked.</span></li>
+          <li><b>₹899</b><span>Adds customer photos from an Android phone, and cloud backup.</span></li>
+          <li><b>₹1,399</b><span>Up to five computers, for a bigger team.</span></li>
+        </ol>
+        <p class="small">Monthly prices.</p>
+        <p class="gap" data-gap>
+          Your words go here: how you chose these prices, and how your first customers found you.
+        </p>
+      </section>
+
+      <section class="built" id="versions">
+        <article class="v1">
+          <h2>Built three times</h2>
+          <div>
+            <h3>First, in Python</h3>
+            <p>A Windows app with a fingerprint scanner.</p>
+          </div>
+          <button id="scan" type="button" aria-label="Press and hold to scan a fingerprint">
+            <svg id="print" viewBox="0 0 300 400" aria-hidden="true"></svg
+            ><span id="scanned" aria-live="polite">Press and hold</span>
+          </button>
+        </article>
+        <article class="v2">
+          <div>
+            <h3>Then again, in Electron</h3>
+            <p>The core was rebuilt: customers, loans, repayments, interest, staff access and reports.</p>
+          </div>
+          <img class="tilt" src="/src/loanpro/dashboard.webp" width="1780" height="860" loading="lazy" alt="" />
+        </article>
+        <article class="v3">
+          <div>
+            <h3>Now, for the web</h3>
+            <p>
+              In progress. It is being built to match all 167 of the desktop app’s endpoints, so shops can move without
+              losing their data.
+            </p>
+          </div>
+          <div class="ends" id="ends" role="img" aria-label="167 squares, one for each endpoint"></div>
+        </article>
+      </section>
+
+      <section class="tech" id="technical">
+        <h2>For technical readers</h2>
+        <dl>
+          <div>
+            <dt>Half-saved books</dt>
+            <dd>
+              In the web version, closing a loan and moving the day’s cash happen in one Postgres function. It all
+              saves, or none of it does.
+            </dd>
+          </div>
+          <div>
+            <dt>One shop seeing another’s data</dt>
+            <dd>Each shop’s records are kept apart with row-level security.</dd>
+          </div>
+          <div>
+            <dt>No internet</dt>
+            <dd>The Windows app keeps working offline, so nobody waits at the counter.</dd>
+          </div>
+          <div>
+            <dt>Built with</dt>
+            <dd>
+              Python, PySide6 and MySQL first. Then Electron and MySQL. The web version uses Next.js, TypeScript,
+              Supabase and Cloudflare R2.
+            </dd>
+          </div>
+        </dl>
+        <h2 class="diff">What I’d do differently</h2>
+        <p class="gap" data-gap>Your words go here: one honest answer.</p>
+      </section>
+
+      <section class="next">
+        <h2><a href="/#stackivo">Next, Stackivo</a></h2>
+        <p><a href="mailto:j.akshat248@gmail.com">j.akshat248@gmail.com</a><a href="/">All six projects</a></p>
+      </section>
+    </main>
+    <script type="module" src="/src/loanpro/main.js"></script>
+  </body>
+</html>

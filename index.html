@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Akshat Jain</title>
+    <meta
+      name="description"
+      content="Akshat Jain builds products, from payment recovery for freelancers to gold-loan software, and is looking for a founder’s office role."
+    />
+    <!-- Remove this line only when Akshat has approved every sentence. -->
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#050505" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <meta property="og:title" content="Akshat Jain" />
+    <meta
+      property="og:description"
+      content="Akshat Jain builds products, from payment recovery for freelancers to gold-loan software, and is looking for a founder’s office role."
+    />
+    <meta property="og:type" content="website" />
+  </head>
+  <body>
+    <header>
+      <a href="#top">Akshat Jain</a>
+      <nav aria-label="Page"><a href="#stackivo">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    </header>
+    <main>
+      <section class="open" id="top">
+        <div class="pin">
+          <canvas id="room" aria-hidden="true"></canvas>
+          <div class="hit" id="hit"></div>
+          <div class="who" id="who">
+            <h1>Akshat Jain</h1>
+            <p>
+              I build products, from payment recovery for freelancers to gold-loan software. I’m looking for a founder’s
+              office role.
+            </p>
+          </div>
+          <div class="menu" id="menu" role="group" aria-label="Walk to a project"></div>
+          <button id="open" type="button"><b></b><span></span></button>
+          <div id="veil"></div>
+        </div>
+      </section>
+
+      <section class="stk" id="stackivo">
+        <div class="stkhead">
+          <h2>Stackivo</h2>
+          <div>
+            <p>
+              One workspace for Indian freelancers and creators: clients, contracts, GST invoices and payments. When a
+              client pays late, it drafts the follow-up for you to approve.
+            </p>
+            <p class="role">Founder. In early access. <a href="https://stackivo.me">Visit stackivo.me</a></p>
+          </div>
+        </div>
+        <div class="case">
+          <div class="who3d">
+            <canvas
+              id="bot"
+              role="img"
+              aria-label="Collectant, Stackivo’s orange payment agent, holding a phone"
+            ></canvas>
+          </div>
+          <div class="desk" id="desk">
+            <div class="bill"><b>Aster House</b><b>₹15,000</b><span>Winter launch, 11 days late</span></div>
+            <div class="step" id="s1">
+              <h3>Your client hasn’t paid. What did they last say?</h3>
+              <div class="says" id="says"></div>
+            </div>
+            <ul class="found" id="found" aria-live="polite"></ul>
+            <div class="step" id="s2" hidden>
+              <h3>Ready for your yes</h3>
+              <p id="draft" role="textbox" aria-multiline="true" aria-label="Follow-up message"></p>
+              <div class="acts">
+                <button id="yes" type="button">Approve</button
+                ><button id="edit" type="button" class="ghost">Edit</button>
+              </div>
+            </div>
+            <div class="step" id="s3" hidden aria-live="polite">
+              <h3 id="end"></h3>
+              <p id="endp"></p>
+              <button id="again" type="button" class="ghost">Try another reply</button>
+            </div>
+            <p class="made">A made-up client. Collectant is Stackivo’s payment agent.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="lp" id="loanpro">
+        <div class="lpstage">
+          <canvas
+            id="gold"
+            role="img"
+            aria-label="A shop scale with gold bangles, a ring and a chain beside it"
+          ></canvas
+          ><i id="flash"></i>
+        </div>
+        <div class="lphead">
+          <h2>LoanPro</h2>
+          <p>Gold and silver lenders keep their loans in paper registers. LoanPro replaces the registers.</p>
+          <p class="role">
+            Founder. 45–50 paying users. I own the product, the pricing and every release.
+            <a href="https://loanpro.tech">Visit loanpro.tech</a>
+          </p>
+          <a class="story" href="/loanpro/">How I built LoanPro</a>
+        </div>
+        <div class="slip" id="slip">
+          <div id="l1">
+            <h3>A customer needs a loan. Put their gold on the scale.</h3>
+            <div class="chips" id="chips"></div>
+            <button id="snap" type="button" disabled>Take the photo</button>
+          </div>
+          <div id="l2" hidden>
+            <div class="tick">
+              <img id="shot" alt="The photo you just took of the gold on the scale" />
+              <dl>
+                <div>
+                  <dt>Loan no.</dt>
+                  <dd id="lno"></dd>
+                </div>
+                <div>
+                  <dt>Weight</dt>
+                  <dd id="lwt"></dd>
+                </div>
+                <div>
+                  <dt>Lent</dt>
+                  <dd id="lam"></dd>
+                </div>
+                <div>
+                  <dt>Interest</dt>
+                  <dd>2% a month</dd>
+                </div>
+              </dl>
+            </div>
+            <button id="save" type="button">Save the loan</button>
+          </div>
+          <div id="l3" hidden>
+            <h3>Three months later, they’re back.</h3>
+            <div class="sum">
+              <span>Lent</span><b id="c1"></b><span>Three months’ interest</span><b id="c2"></b><span>To collect</span
+              ><b id="c3"></b>
+            </div>
+            <button id="close" type="button">Close the loan</button>
+          </div>
+          <div id="l4" hidden aria-live="polite">
+            <h3 class="won">The gold goes home.</h3>
+            <p id="l4p"></p>
+            <button id="lagain" type="button">Serve the next customer</button>
+          </div>
+          <p class="made">A made-up customer, price and rate.</p>
+        </div>
+      </section>
+
+      <section class="go" id="growth">
+        <div class="gohead">
+          <h2>Growth Ops</h2>
+          <div>
+            <p>
+              Finds companies that just raised money, scores whether they fit, and writes a first email. Once a person
+              approves it, an agent handles the replies until a call is booked.
+            </p>
+            <p class="role">Coursework, with Sprinto as the example company.</p>
+          </div>
+        </div>
+        <div class="line">
+          <canvas
+            id="belt"
+            role="img"
+            aria-label="A sorting line. Company boxes pass under a scanner that scores each one out of 100"
+          ></canvas>
+        </div>
+        <div class="ctl">
+          <div id="gmsg" aria-live="polite">
+            <h3></h3>
+            <p></p>
+          </div>
+          <div class="btns" id="gbtn"></div>
+        </div>
+        <p class="made">
+          Made-up companies. The scoring is real: 70 or more goes through, 40 to 69 comes to a person, under 40 is
+          dropped.
+        </p>
+      </section>
+
+      <section class="rp" id="ripple">
+        <canvas
+          id="dom"
+          role="img"
+          aria-label="A curving line of dominoes. The first is the keynote, and five more carry the names of what it affects"
+        ></canvas>
+        <div class="rphead">
+          <h2>Ripple</h2>
+          <p>When one thing changes in an event plan, Ripple lists everything else it affects.</p>
+          <p class="role">
+            Built by two of us, together. <a href="https://ripple-brown-seven.vercel.app/">Open Ripple</a>
+          </p>
+          <button id="push" type="button">Move the keynote</button>
+        </div>
+        <ol id="falls" aria-live="polite"></ol>
+      </section>
+
+      <section class="rl" id="ruleledger">
+        <div class="rlhead">
+          <h2>RuleLedger</h2>
+          <div>
+            <p>
+              Keeps a team’s operating rules current. Ask what a rule is today, or what it was on any date, and the
+              answer quotes its source.
+            </p>
+            <p class="role">Built alone. In testing, on synthetic data.</p>
+          </div>
+        </div>
+        <canvas id="flap" role="img" aria-label="A flip board showing a rule"></canvas>
+        <div class="ask">
+          <h3 id="rq"></h3>
+          <div class="btns" id="rb"></div>
+          <div id="ra" aria-live="polite"></div>
+        </div>
+        <p class="made">Made-up rules.</p>
+      </section>
+
+      <section class="vn" id="ventro">
+        <div class="vnhead">
+          <h2>Ventro</h2>
+          <div>
+            <p>Tracks AI funding rounds, and compares what investors say they fund with what their deals show.</p>
+            <p class="role">
+              I built Ventro’s complete backend and automation. <a href="https://ventro-dun.vercel.app/">Open Ventro</a>
+            </p>
+          </div>
+        </div>
+        <h3 id="vq">You’re raising money for a health startup. All three say they back health. Who really does?</h3>
+        <div class="lens" id="lens">
+          <div class="lay" id="layA"></div>
+          <div class="lay" id="layB" aria-hidden="true"></div>
+        </div>
+        <div class="picks" id="picks"></div>
+        <p class="made">Made-up investors and deals.</p>
+      </section>
+
+      <section class="about" id="about">
+        <h2>
+          I built LoanPro alongside a commerce degree. I’m now studying Applied AI and Agentic Systems at Masters’
+          Union.
+        </h2>
+        <p class="gap" data-gap>Your words go here: why a founder’s office, and what you want to learn there.</p>
+        <dl>
+          <div>
+            <dt>Founder’s Office Intern<span>Developer Bazaar Technologies, Indore</span></dt>
+            <dd>
+              <p>Built a subscription management system that puts the company’s SaaS and AI tools in one place.</p>
+              <p>
+                Co-built a Slack and AI workflow that turns product feedback from several sources into one summary, then
+                Jira tickets.
+              </p>
+              <p>Tested TokenMetr, a prompt-compression product, before launch and documented what I found.</p>
+            </dd>
+          </div>
+          <div>
+            <dt>Masters’ Union</dt>
+            <dd><p>Applied AI and Agentic Systems</p></dd>
+          </div>
+          <div>
+            <dt>School of Commerce, DAVV, Indore</dt>
+            <dd><p>Bachelor of Commerce, CGPA 8.96</p></dd>
+          </div>
+        </dl>
+      </section>
+      <section class="end" id="contact">
+        <h2>Hiring for a founder’s office? Write to me.</h2>
+        <p>
+          <a href="mailto:j.akshat248@gmail.com">j.akshat248@gmail.com</a
+          ><a href="https://www.linkedin.com/in/akshat-jain-5785451b4">LinkedIn</a
+          ><a href="https://github.com/akshat-ships">GitHub</a>
+        </p>
+      </section>
+    </main>
+    <script type="module" src="/src/home/main.js"></script>
+  </body>
+</html>
